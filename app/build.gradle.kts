@@ -123,7 +123,7 @@ configurations.configureEach {
             "org.apache.commons:commons-compress:1.28.0",
             "io.netty:netty-codec:4.1.139.Final",
             "io.netty:netty-codec-http:4.1.139.Final",
-            "io.netty:netty-codec-http2:4.1.139.Final",
+            "io.netty:netty-codec-http2:4.1.142.Final",
             "io.netty:netty-common:4.1.139.Final",
             "io.netty:netty-buffer:4.1.139.Final",
             "io.netty:netty-transport:4.1.139.Final",
@@ -193,7 +193,7 @@ dependencies {
         implementation("org.apache.commons:commons-compress:1.28.0")
         implementation("io.netty:netty-codec:4.1.139.Final")
         implementation("io.netty:netty-codec-http:4.1.139.Final")
-        implementation("io.netty:netty-codec-http2:4.1.139.Final")
+        implementation("io.netty:netty-codec-http2:4.1.142.Final")
         implementation("io.netty:netty-common:4.1.139.Final")
         implementation("io.netty:netty-buffer:4.1.139.Final")
         implementation("io.netty:netty-transport:4.1.139.Final")
