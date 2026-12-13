@@ -114,12 +114,12 @@ configurations.configureEach {
         failOnChangingVersions()
         // Supply chain hardening: force patched versions across all configurations
         force(
-            "com.google.code.gson:gson:2.14.0",
+            "com.google.code.gson:gson:2.15.0",
             "com.google.protobuf:protobuf-java:3.25.5",
             "com.google.protobuf:protobuf-kotlin:3.25.5",
             "org.bouncycastle:bcprov-jdk18on:1.87",
-            "org.bouncycastle:bcpkix-jdk18on:1.86",
-            "org.bouncycastle:bcpg-jdk18on:1.86",
+            "org.bouncycastle:bcpkix-jdk18on:1.87",
+            "org.bouncycastle:bcpg-jdk18on:1.87",
             "org.apache.commons:commons-compress:1.28.0",
             "io.netty:netty-codec:4.1.139.Final",
             "io.netty:netty-codec-http:4.1.139.Final",
@@ -188,8 +188,8 @@ dependencies {
         implementation("com.google.protobuf:protobuf-java:3.25.5")
         implementation("com.google.protobuf:protobuf-kotlin:3.25.5")
         implementation("org.bouncycastle:bcprov-jdk18on:1.87")
-        implementation("org.bouncycastle:bcpkix-jdk18on:1.86")
-        implementation("org.bouncycastle:bcpg-jdk18on:1.86")
+        implementation("org.bouncycastle:bcpkix-jdk18on:1.87")
+        implementation("org.bouncycastle:bcpg-jdk18on:1.87")
         implementation("org.apache.commons:commons-compress:1.28.0")
         implementation("io.netty:netty-codec:4.1.139.Final")
         implementation("io.netty:netty-codec-http:4.1.139.Final")
