@@ -124,7 +124,7 @@ configurations.configureEach {
             "io.netty:netty-codec:4.1.139.Final",
             "io.netty:netty-codec-http:4.1.139.Final",
             "io.netty:netty-codec-http2:4.1.139.Final",
-            "io.netty:netty-common:4.1.139.Final",
+            "io.netty:netty-common:4.1.142.Final",
             "io.netty:netty-buffer:4.1.139.Final",
             "io.netty:netty-transport:4.1.139.Final",
             "io.netty:netty-handler:4.1.139.Final",
@@ -194,7 +194,7 @@ dependencies {
         implementation("io.netty:netty-codec:4.1.139.Final")
         implementation("io.netty:netty-codec-http:4.1.139.Final")
         implementation("io.netty:netty-codec-http2:4.1.139.Final")
-        implementation("io.netty:netty-common:4.1.139.Final")
+        implementation("io.netty:netty-common:4.1.142.Final")
         implementation("io.netty:netty-buffer:4.1.139.Final")
         implementation("io.netty:netty-transport:4.1.139.Final")
         implementation("io.netty:netty-handler:4.1.139.Final")
